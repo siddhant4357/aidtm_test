@@ -1,8 +1,4 @@
-# ⚡ Energy Consumption Forecasting - Predictive Analytics
-
-**Author:** Siddhant Sankesara  
-**Role:** Data Scientist - Predictive Analytics  
-**Date:** January 16, 2026
+# ⚡ Energy Consumption Forecasting 
 
 ---
 
